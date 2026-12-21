@@ -2,6 +2,7 @@
   box-sizing: border-box;
   margin: 0;
   padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
 }
 
 body {
@@ -176,4 +177,100 @@ a.btn-online {
   height: auto;
   object-fit: contain;
   filter: drop-shadow( rgba(107, 38, 235, 0.4));
+}
+
+.mas4 {
+  padding: 64px 0;
+
+}
+
+.mas4-inner {
+  
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 48px;
+}
+
+.mas4-left {
+font-family: Arial, Helvetica, sans-serifs;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.mas4-img {
+  width: 100%;
+  max-width: 520px;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+.mas4-right {
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.mas4-title {
+  font-size: 30px;
+  font-weight: 600;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #161922;
+  margin-bottom: 16px;
+  max-width: 500px;
+}
+
+.mas4-text {
+  font-size: 18px;
+  color: #4b5563;
+  margin-bottom: 28px;
+  max-width: 600px;
+}
+
+.mas4-qr-box {
+  background: #ffffff;
+  padding: 12px;
+  border-radius: 14px;
+  margin-bottom: 24px;
+  box-shadow: 0 8px 24px rgba(17, 20, 26, 0.08);
+}
+
+.mas4-qr {
+  width: 200px;
+  height: 200px;
+  display: block;
+  object-fit: contain;
+}
+
+.mas4-btn {
+  display: inline-block;
+  background: #6b26eb;
+  color: #ffffff;
+  padding: 12px 28px;
+  border-radius: 24px;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.mas4-btn:hover {
+  background: #5519c6;
+}
+
+.mas4-qr-row {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.mas4-qr-box {
+  background: #ffffff;
+  padding: 12px;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(17, 20, 26, 0.08);
+  flex-shrink: 0;
 }
