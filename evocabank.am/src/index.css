@@ -112,3 +112,68 @@ a.btn-online {
   text-decoration: none;
   cursor: pointer;
 }
+
+.mas3 {
+  background: black;
+  min-height: 500px;
+  display: flex;
+  border-radius: 0px 0px 0px 200px;
+  font-family: Arial, Helvetica, sans-serif;
+  align-items: center;
+  padding: 50px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.mas3-inner {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 40px;
+}
+
+.mas3-content {
+  z-index: 2;
+}
+
+.mas3-title {
+  font-size: 44px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #ffffff;
+  margin-bottom: 18px;
+  letter-spacing: -0.5px;
+}
+
+.mas3-subtitle {
+  font-size: 17px;
+  color: #ccd4e0;
+  max-width: 500px;
+  margin-bottom: 32px;
+  font-weight: 400;
+}
+
+.mas3-btn {
+  display: inline-block;
+  background: #ffffff;
+  color: #472467;
+  padding: 12px 28px;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.mas3-graphic {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.mas3-img {
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow( rgba(107, 38, 235, 0.4));
+}
